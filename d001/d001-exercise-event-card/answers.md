@@ -33,7 +33,7 @@
 <h1>Community code hour</h1>
 ```
 
-The tab changes to `Evening code hour`, but the heading stays `Community code hour` because it was typed in by hand. I would change the heading line to `<h1><?= $eventTitle ?></h1>` so it uses the variable too.
+The tab changes to Evening code hour, but the heading stays Community code hour because it was typed in by hand. 
 
 ## 4. A classmate's room line has a mistake. What does the page show? Which part of the line is wrong?
 
@@ -41,9 +41,9 @@ The tab changes to `Evening code hour`, but the heading stays `Community code ho
 <p>Room: <?= $room ></p>
 ```
 
-The page gets a PHP parse error because the echo is not closed. The line needs `?>` after `$room`, like this: `<p>Room: <?= $room ?></p>`.
+The page gets a PHP parse error because the echo is not closed. The line needs `?>` after $room, like this: `<p>Room: <?= $room ?></p>.
 
 ## 5. The club wants the tab to show `Community code hour - Saturday coding club`, and the heading must not change. Which line do you change, and what does it look like? Why does the heading not change?
 
 
-I would change the title line to `<title><?= $eventTitle ?> - Saturday coding club</title>`. The heading stays the same because I only changed the `<title>` line, not the heading line.
+I would change the title line to <title><?= $eventTitle ?> - Saturday coding club</title>. The heading stays the same because I only changed the <title> line, not the heading line.
